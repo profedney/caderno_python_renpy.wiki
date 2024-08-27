@@ -22,7 +22,7 @@
    python --version
    ```
 
-3. Se o Python estiver instalado, você verá a versão instalada, por exemplo, `Python 3.9.1`.
+3. Se o Python estiver instalado, você verá a versão instalada, por exemplo, `Python 3.12.1`.
 
 4. Caso o comando retorne um erro ou uma mensagem indicando que o Python não foi encontrado, você precisará instalá-lo. Siga para a próxima seção.
 
