@@ -8,6 +8,7 @@
 3. [Instalando a extensão Python no Visual Studio Code](#instalando-a-extensão-python-no-visual-studio-code)
 4. [Criando e executando um programa "Olá Mundo"](#criando-e-executando-um-programa-olá-mundo)
 5. [Entendendo Variáveis em Python](#entendendo-variáveis-em-python)
+5. [Entendendo Operações Matemáticas em Python](#entendendo-operações-matemáticas-em-python)
 
 ---
 
