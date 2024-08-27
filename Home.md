@@ -133,3 +133,92 @@ print("Idade:", idade)     # Saída: Idade: 30
 print("Altura:", altura)   # Saída: Altura: 1.68
 print("Ativo:", ativo)     # Saída: Ativo: True
 ```
+
+
+## Entendendo Operações Matemáticas em Python
+
+Nesta seção, vamos explorar como realizar operações matemáticas básicas em Python, utilizando variáveis para armazenar os valores e resultados. Vamos usar o seguinte exemplo de código:
+
+```python
+a = 12
+b = 3
+somar = a + b
+sub = a - b
+mult = a * b
+div = a / b
+print("A Soma é:", somar)
+print("A Subtração é:", sub)
+print("A Multiplicação é:", mult)
+print("A Divisão é:", div)
+```
+
+### Explicação do Código
+
+1. **Definição das Variáveis `a` e `b`**
+
+   ```python
+   a = 12
+   b = 3
+   ```
+
+   - Aqui, estamos criando duas variáveis `a` e `b`, e atribuindo a elas os valores `12` e `3`, respectivamente. Essas variáveis serão usadas para realizar as operações matemáticas.
+
+2. **Somando `a` e `b`**
+
+   ```python
+   somar = a + b
+   ```
+
+   - Estamos somando os valores armazenados nas variáveis `a` e `b`. O resultado da soma (`12 + 3 = 15`) é armazenado na variável `somar`.
+
+3. **Subtraindo `b` de `a`**
+
+   ```python
+   sub = a - b
+   ```
+
+   - Aqui, subtraímos o valor de `b` do valor de `a`. O resultado da subtração (`12 - 3 = 9`) é armazenado na variável `sub`.
+
+4. **Multiplicando `a` e `b`**
+
+   ```python
+   mult = a * b
+   ```
+
+   - Multiplicamos os valores de `a` e `b`. O resultado da multiplicação (`12 * 3 = 36`) é armazenado na variável `mult`.
+
+5. **Dividindo `a` por `b`**
+
+   ```python
+   div = a / b
+   ```
+
+   - Aqui, dividimos o valor de `a` pelo valor de `b`. O resultado da divisão (`12 / 3 = 4.0`) é armazenado na variável `div`. Note que, em Python, a divisão sempre resulta em um número de ponto flutuante (`float`), por isso o resultado é `4.0` em vez de `4`.
+
+6. **Imprimindo os Resultados**
+
+   ```python
+   print("A Soma é:", somar)
+   print("A Subtração é:", sub)
+   print("A Multiplicação é:", mult)
+   print("A Divisão é:", div)
+   ```
+
+   - Utilizamos a função `print()` para exibir os resultados das operações. Cada chamada à função `print()` mostra uma linha de texto no console. O texto dentro das aspas é impresso exatamente como está, seguido pelo valor da variável que contém o resultado da operação.
+
+   - **Saída Esperada:**
+     ```
+     A Soma é: 15
+     A Subtração é: 9
+     A Multiplicação é: 36
+     A Divisão é: 4.0
+     ```
+
+### Resumo
+
+Neste exemplo, vimos como usar Python para realizar operações matemáticas básicas como adição, subtração, multiplicação e divisão. Armazenamos os resultados em variáveis e utilizamos a função `print()` para exibir esses resultados no console.
+
+Este é um exemplo simples, mas que serve como base para operações mais complexas e lógicas matemáticas em Python. Ao dominar essas operações básicas, você poderá construir scripts e programas mais avançados no futuro.
+
+
+
